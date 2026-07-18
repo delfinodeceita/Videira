@@ -125,7 +125,7 @@ export default function Login({ onLoginSuccess, membros }: LoginProps) {
           Igreja Videira
         </h2>
         <p className="mt-2 text-center text-xs text-slate-500 font-medium">
-          Sistema de Gestão de Células e Supervisão Hierárquica
+          Sistema de Gestão de Igreja em Células
         </p>
       </div>
 
@@ -161,7 +161,7 @@ export default function Login({ onLoginSuccess, membros }: LoginProps) {
                   value={usernameOrEmail}
                   onChange={(e) => setUsernameOrEmail(e.target.value)}
                   className="block w-full pl-10 pr-3 py-2.5 border border-slate-200 rounded-xl text-xs placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-all font-medium"
-                  placeholder="Ex: helioalves@gmail.com ou Pr. Hélio Alves"
+                  placeholder="Digite seu e-mail"
                 />
               </div>
             </div>
