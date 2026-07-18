@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Células - Igreja Videira",
+  "description": "Sistema de gestão e acompanhamento de células para a Igreja Videira, com controle de acesso e visualização hierárquica por perfil (Pastor, Obreiro, Discipulador, Líder e Anfitrião).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
